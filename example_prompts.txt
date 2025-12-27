@@ -1,0 +1,8 @@
+# One prompt per line. Lines starting with # are ignored.
+
+
+Tell me about the most popular street food in laos
+Tell me the most hygienic city to have street food in 
+Where can i find the cheapest food?
+
+
